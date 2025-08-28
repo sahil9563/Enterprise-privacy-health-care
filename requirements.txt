@@ -1,0 +1,44 @@
+# Enterprise Healthcare Privacy Intelligence Platform - Requirements
+
+# Core dependencies
+fastapi>=0.68.0,<0.69.0
+uvicorn>=0.15.0,<0.16.0
+pydantic>=1.8.0,<2.0.0
+
+# Machine Learning
+torch>=1.9.0,<2.0.0
+transformers>=4.12.0,<5.0.0
+numpy>=1.21.0,<2.0.0
+scikit-learn>=1.0.0,<2.0.0
+
+# Streaming and Real-time Processing
+kafka-python>=2.0.0,<3.0.0
+redis>=3.5.0,<4.0.0
+
+# Healthcare Data Standards
+fhirclient>=4.0.0,<5.0.0
+hl7>=1.0.0,<2.0.0
+
+# Database
+psycopg2-binary>=2.9.0,<3.0.0
+sqlalchemy>=1.4.0,<2.0.0
+
+# Utilities
+python-dateutil>=2.8.0,<3.0.0
+requests>=2.25.0,<3.0.0
+pyyaml>=5.4.0,<6.0.0
+
+# Testing
+pytest>=6.2.0,<7.0.0
+pytest-benchmark>=3.4.0,<4.0.0
+pytest-cov>=2.12.0,<3.0.0
+
+# Security
+cryptography>=3.4.0,<4.0.0
+pyjwt>=2.1.0,<3.0.0
+
+# Compliance
+audit-log>=1.0.0,<2.0.0
+
+# Performance Monitoring
+prometheus-client>=0.11.0,<1.0.0
